@@ -1,0 +1,26 @@
+Category,Points,Scripture,Question,A,B,C,D,Correct
+Family Ties,100,Genesis 5:6,Which son did Seth beget?,Cainan,Enoch,Jared,Enosh,D
+Family Ties,200,Genesis 5:12,Who was Mahalalel’s father?,Cainan,Jared,Seth,Enosh,A
+Family Ties,300,Genesis 5:18,Which son did Jared beget?,Methuselah,Enoch,Cainan,Lamech,B
+Family Ties,400,Genesis 5:25,Who was Lamech’s father?,Methuselah,Jared,Enoch,Mahalalel,A
+Family Ties,500,Genesis 5:32,Which three individuals were Noah’s sons?,"Shem, Cainan, and Japheth","Shem, Ham, and Enosh","Shem, Ham, and Japheth","Mahalalel, Ham, and Japheth",C
+Age at Fatherhood,100,Genesis 5:18,How old was Jared when he begot his named son?,152 years,172 years,162 years,192 years,C
+Age at Fatherhood,200,Genesis 5:21,How old was Enoch when he begot Methuselah?,65 years,75 years,55 years,85 years,A
+Age at Fatherhood,300,Genesis 5:25,How old was Methuselah when he begot his named son?,177 years,197 years,167 years,187 years,D
+Age at Fatherhood,400,Genesis 5:28,How old was Lamech when he begot the son introduced in this verse?,172 years,192 years,182 years,202 years,C
+Age at Fatherhood,500,Genesis 5:32,What age is recorded for Noah in the final verse of Genesis 5?,400 years,500 years,600 years,700 years,B
+Years After,100,Genesis 5:7,How many more years did Seth live after begetting his named son?,817 years,837 years,807 years,827 years,C
+Years After,200,Genesis 5:10,How many more years did Enosh live after begetting Cainan?,815 years,835 years,825 years,805 years,A
+Years After,300,Genesis 5:13,How many more years did Cainan live after begetting his named son?,840 years,860 years,850 years,820 years,A
+Years After,400,Genesis 5:16,How many more years did Mahalalel live after begetting Jared?,810 years,870 years,850 years,830 years,D
+Years After,500,Genesis 5:4–30,What other children are repeatedly mentioned in the years following the birth of a named son?,Sons only,Sons and daughters,Grandchildren only,Daughters only,B
+Length of Life,100,Genesis 5:5,How many years did Adam live in total?,920 years,930 years,950 years,940 years,B
+Length of Life,200,Genesis 5:20,Whose total lifespan was 962 years?,Adam,Seth,Jared,Cainan,C
+Length of Life,300,Genesis 5:23,How many years are recorded for Enoch’s entire life?,355 years,385 years,375 years,365 years,D
+Length of Life,400,Genesis 5:27,How many years did Methuselah live in total?,989 years,959 years,979 years,969 years,D
+Length of Life,500,Genesis 5:31,Which individual lived 777 years?,Enoch,Methuselah,Jared,Lamech,D
+Beyond the Numbers,100,Genesis 5:2,What did God do for mankind on the day of creation?,He blessed them.,He commanded them to build an ark.,He gave them the law.,He sent them into exile.,A
+Beyond the Numbers,200,Genesis 5:2,He created them ______,young and old,male and female,strong and weak,rich and poor,B
+Beyond the Numbers,300,Genesis 5:3,In whose likeness and image was Seth begotten?,Cainan’s,Adam’s,Noah’s,Enosh’s,B
+Beyond the Numbers,400,Genesis 5:24,What happened to Enoch? The verse says God ______ him.,forgot,condemned,rejected,took,D
+Beyond the Numbers,500,Genesis 5:29,What had the Lord cursed according to Lamech?,The trees,The waters,The ground,The heavens,C

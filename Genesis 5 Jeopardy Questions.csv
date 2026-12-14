@@ -1,0 +1,26 @@
+Category,Points,Scripture,Question,A,B,C,D,Correct
+Family Ties,100,Genesis 5:3,What son did Adam name in Genesis 5:3?,Abel,Cain,Enosh,Seth,D
+Family Ties,200,Genesis 5:9,Who begot Cainan?,Jared,Enosh,Seth,Mahalalel,B
+Family Ties,300,Genesis 5:15,Which son did Mahalalel beget?,Enoch,Jared,Lamech,Cainan,B
+Family Ties,400,Genesis 5:21,Who was the father of Methuselah?,Enoch,Jared,Enosh,Lamech,A
+Family Ties,500,Genesis 5:28–29,Who gave Noah his name?,Lamech,Jared,Methuselah,Enoch,A
+Age at Fatherhood,100,Genesis 5:3,How old was Adam when he begot the son named in this verse?,150 years,140 years,120 years,130 years,D
+Age at Fatherhood,200,Genesis 5:6,At what age did Seth beget Enosh?,115 years,110 years,105 years,100 years,C
+Age at Fatherhood,300,Genesis 5:9,How old was Enosh when he begot his named son?,95 years,75 years,90 years,85 years,C
+Age at Fatherhood,400,Genesis 5:12,How old was Cainan when he begot Mahalalel?,75 years,70 years,80 years,60 years,B
+Age at Fatherhood,500,Genesis 5:15,How old was Mahalalel when he begot his named son?,80 years,65 years,75 years,60 years,B
+Years After,100,Genesis 5:4,How many more years did Adam live after begetting his named son?,820 years,810 years,800 years,790 years,C
+Years After,200,Genesis 5:19,How many more years did Jared live after begetting Enoch?,850 years,780 years,820 years,800 years,D
+Years After,300,Genesis 5:22,How many years are recorded for Enoch after he begot his named son?,400 years,250 years,300 years,350 years,C
+Years After,400,Genesis 5:26,How many more years did Methuselah live after begetting Lamech?,802 years,772 years,792 years,782 years,D
+Years After,500,Genesis 5:30,How many more years did Lamech live after begetting his named son?,585 years,605 years,615 years,595 years,D
+Length of Life,100,Genesis 5:8,How many years did Seth live in total?,902 years,932 years,912 years,922 years,C
+Length of Life,200,Genesis 5:11,Whose total lifespan was 905 years?,Enosh,Mahalalel,Cainan,Seth,A
+Length of Life,300,Genesis 5:14,What was Cainan’s total lifespan?,910 years,920 years,900 years,940 years,A
+Length of Life,400,Genesis 5:17,Which individual lived 895 years?,Lamech,Cainan,Mahalalel,Jared,C
+Length of Life,500,Genesis 5:5–31,Who had the longest recorded lifespan in Genesis 5?,Methuselah,Seth,Adam,Jared,A
+Beyond the Numbers,100,Genesis 5:1,Whose genealogy is introduced in Genesis 5?,Noah,Adam,Seth,Enoch,B
+Beyond the Numbers,200,Genesis 5:1,In whose likeness did God create man?,The likeness of angels,God’s likeness,The likeness of animals,The likeness of the earth,B
+Beyond the Numbers,300,Genesis 5:2,called them ______ in the day they were created.,Children,Mankind,Servants,People,B
+Beyond the Numbers,400,Genesis 5:22–24,Enoch ______ with God.,walked,argued,wrestled,bargained,A
+Beyond the Numbers,500,Genesis 5:29,What did Noah’s naming anticipate relief concerning?,Their lack of food and water,Their journey and travels,Their disputes and wars,Their work and the toil of their hands,D
